@@ -11,6 +11,8 @@ ANSWERS=(
     "Outlook not so good."
     "Very doubtful."
     "Ask again later."
+    "You've Got To Be Kidding..."
+    "That's Ridiculous."
 )
 
 echo "--- The Magic 8-Ball ---"
