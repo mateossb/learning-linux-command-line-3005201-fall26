@@ -4,8 +4,8 @@
 # Pattern Matching Lab Setup Script
 # Usage: sudo ./load_users.sh <user1,user2,...> <group_name>
 #
-# Creates users, assigns them to groups, and injects random security issues
-# to be found by the 'grep' and 'find' commands.
+# Creates lab users and groups, then randomly adds test markers and
+# world-writable files for grep and find security exercises.
 # ----------------------------------------------------------------------
 
 # --- Configuration ---
