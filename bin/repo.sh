@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Codespaces repo symlink script
+# Creates a ~/repo symlink to the current repository in Codespaces.
 
 # ----------------------------------------------------------------------
 # 1. Define Variables (Using readlink -f to avoid symlink loops)
