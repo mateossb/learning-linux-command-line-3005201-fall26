@@ -1,5 +1,5 @@
 #!/bin/bash
-# A script that simulates a Magic 8-Ball using an array and randomness.
+# Reads a question and randomly selects one of ten Magic 8-Ball responses.
 
 # Define the array of possible answers.
 ANSWERS=(
